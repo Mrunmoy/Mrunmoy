@@ -1,14 +1,10 @@
-<!-- 🌅 HEADER IMAGE -->
 <p align="center">
-  <img src="./assets/header.png" alt="Header Banner" width="100%"/>
-</p>
-
-<!-- 🧙‍♂️✨ Typing Spell -->
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=30&pause=1000&center=true&vCenter=true&width=900&height=70&lines=Hey+there+👋+I'm+Mrunmoy;I+brew+embedded+AI%2C+robotics%2C+and+smart+potions;Open+source+is+my+arcane+playground+🎮" />
+  <img src="./assets/banner.png" alt="Banner" width="100%"/><br/>
+  <img src="./assets/motto.png" alt="Build, Tinker, Inspire, Repeat" width="100%"/>
 </p>
 
 <p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=28&pause=1000&center=true&vCenter=true&width=900&height=48&lines=Hey+there+👋+I'm+Mrunmoy;I+brew+embedded+AI%2C+robotics%2C+and+smart+potions;Open+source+is+my+arcane+playground+🎮" alt="Animated greeting"/><br/>
   <b>Engineer · Builder · Tinkerer</b><br/>
   Hardware, embedded systems, C++, and ML.<br/>
   🌏 Sydney, Australia &nbsp;|&nbsp; 🛠️ Always building &nbsp;|&nbsp; ✨ Let’s make smart machines talk!
